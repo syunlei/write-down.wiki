@@ -1,3 +1,10 @@
+2. 찬반
+3. int
+4. double
+5. 
+
+
+
 Welcome to the ex250310 wiki!
 
 [[C언어 주요 문법 정리함]]
